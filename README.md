@@ -154,8 +154,8 @@ All implementations will be documented based on actual training activities and v
 | Day    | Date             | Training Status |
 | ------ | ---------------- | --------------- |
 | Day 01 | 28 December 2026 | Completed       |
-| Day 02 | 29 December 2026 | Upcoming        |
-| Day 03 | 30 December 2026 | Upcoming        |
+| Day 02 | 29 December 2026 | Completed       |
+| Day 03 | 30 December 2026 | Completed       |
 | Day 04 | 31 December 2026 | Upcoming        |
 
 *Additional days will be added as the training progresses.*
