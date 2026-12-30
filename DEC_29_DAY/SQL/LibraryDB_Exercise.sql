@@ -1,26 +1,15 @@
-/*
-    Day 02 - Library Management System
-    SQL Server / SSMS
-    Source: LibraryDB_SQL_Server_Exercise.pdf
 
-    Run the setup section once in a practice SQL Server instance.
-    The assignment's INSERT/UPDATE/DELETE exercises are separated from
-    the initial sample data so that original validation results can be checked first.
-*/
 IF DB_ID(N'LibraryDB') IS NULL
     CREATE DATABASE LibraryDB;
 GO
 USE LibraryDB;
 GO
-
--- Create the tables in parent-to-child order.
 CREATE TABLE dbo.Authors
 (
     AuthorId INT IDENTITY(1,1) PRIMARY KEY,
     AuthorName VARCHAR(100) NOT NULL,
     Country VARCHAR(50) NOT NULL
 );
-
 CREATE TABLE dbo.Books
 (
     BookId INT IDENTITY(1,1) PRIMARY KEY,
