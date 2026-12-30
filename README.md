@@ -1,116 +1,174 @@
-Hexaware Data Engineering Training Labs
-A practical, day-by-day record of my Hexaware Data Engineering
-training. This repository contains class notes, SQL scripts, hands-on
-exercises, explanations, and screenshots of work completed during
-training.
+# Hexaware Data Engineering Training Labs
 
-The goal is to maintain a clear, reproducible learning portfolio that
-demonstrates both the concepts studied and the practical work performed.
-Repository overview
-  Item                                Details
-  Training                            Hexaware -- Data Engineering
+\<p align="center">   \<img src="[https://img.shields.io/badge/Training-Hexaware-blue?style=for-the-badge](https://img.shields.io/badge/Training-Hexaware-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Domain-Data%20Engineering-orange?style=for-the-badge](https://img.shields.io/badge/Domain-Data%20Engineering-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge](https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge)" /> \</p>
 
-  Repository                          HEXAWARE-DATA-ENG-LABS
+## About This Repository
 
-  Primary SQL environment             Microsoft SQL Server
+Welcome to my **Hexaware Data Engineering Training Labs** repository.
 
-  SQL client                          SQL Server Management Studio (SSMS)
+This repository documents my day-by-day learning journey throughout the Hexaware Data Engineering training program. It contains practical assignments, SQL scripts, Python programs, technical notes, implementation details, and execution screenshots.
 
-  Documentation                       Markdown
-Organisation                        One folder for each training day
-Training log
-Day 01 --- 28 December 2026
-Topics: SQL foundations, Employee Management System, and
-introductory domain modelling.
+The primary objective is to maintain a structured and reproducible technical portfolio that demonstrates my understanding of data engineering concepts through practical implementation.
 
-Work documented: - Class and object fundamentals. - Inheritance (is-a)
-and composition (has-a) relationships. - Domain-driven modelling
-concepts, entities, and attributes. - SQL Server database and table
-creation. - Employee table design, primary key, and employee
-attributes. - T-SQL practice using INSERT, SELECT, UPDATE, and
-DELETE. - Filtering, sorting, grouping, and aggregate/reporting
-queries. - Common SQL logical query processing order. - SSMS execution
-evidence and table-design screenshots.
+## Training Information
 
-Day 01 files:
-[Open Day 01 – SQL Foundations and Domain Modeling](days/2026-12-28-day-01-sql-foundations-and-domain-modeling/)
-Repository structure
+| Category             | Details                             |
+| -------------------- | ----------------------------------- |
+| Training Program     | Hexaware Data Engineering           |
+| Repository           | HEXAWARE-DATA-ENG-LABS              |
+| Database Platform    | Microsoft SQL Server                |
+| SQL Environment      | SQL Server Management Studio (SSMS) |
+| Documentation        | Markdown                            |
+| Repository Structure | Day-wise documentation              |
+| Current Progress     | Day 01 completed                    |
+
+---
+
+## Training Progress
+
+### Day 01 — 28 December 2026
+
+**Topic: SQL Foundations and Introductory Domain Modeling**
+
+#### Concepts Covered
+
+- Classes and Objects
+- Inheritance – Is-A Relationship
+- Composition – Has-A Relationship
+- Domain-Driven Design (DDD)
+- Understanding Business Domains
+- Entities and Attributes
+- Introduction to Relational Databases
+- SQL Server and SSMS Fundamentals
+
+#### Practical Implementation
+
+**Employee Management System**
+
+Implemented SQL exercises covering:
+
+| No. | Practical Activity         |
+| --- | -------------------------- |
+| 01  | Database Creation          |
+| 02  | Table Creation             |
+| 03  | Inserting Employee Records |
+| 04  | SELECT Queries             |
+| 05  | Filtering and Sorting      |
+| 06  | Aggregate Functions        |
+| 07  | GROUP BY and HAVING        |
+| 08  | UPDATE Operations          |
+| 09  | DELETE Operations          |
+| 10  | SQL Query Processing Order |
+
+#### Technologies Used
+
+- Microsoft SQL Server
+- SQL Server Management Studio
+- T-SQL
+
+#### Day 01 Resources
+
+- [Day 01 Documentation](days/2026-12-28-day-01-sql-foundations-and-domain-modeling/README.md)
+- [SQL Practical Script](days/2026-12-28-day-01-sql-foundations-and-domain-modeling/sql/employee_management_system.sql)
+- [SQL Query Processing Notes](days/2026-12-28-day-01-sql-foundations-and-domain-modeling/notes/sql-query-processing-order.md)
+- [Execution Screenshots and Class Notes](days/2026-12-28-day-01-sql-foundations-and-domain-modeling/evidence/)
+
+---
+
+## Repository Structure
+
+```text
 HEXAWARE-DATA-ENG-LABS/
 │
 ├── README.md
 │
 └── days/
+    │
     └── 2026-12-28-day-01-sql-foundations-and-domain-modeling/
+        │
         ├── README.md
+        │
         ├── sql/
         │   └── employee_management_system.sql
+        │
         ├── notes/
         │   └── sql-query-processing-order.md
+        │
         └── evidence/
             ├── README.md
             ├── employees-table-structure.webp
             ├── class-notes-relationships.webp
             ├── class-notes-domain-and-entities.webp
-            ├── ssms-employees-table-design.png
             ├── ssms-query-results-1.webp
             └── ssms-query-results-2.webp
-Each daily folder is intended to include: - A README.md describing the
-date, objectives, concepts, practical work, and execution
-instructions. - A sql/ or relevant technology folder containing
-runnable exercise files. - A notes/ folder for concise explanations
-and reference material. - An evidence/ folder for genuine screenshots
-and a short evidence index.
-Running the SQL exercises in SSMS
-For the Day 01 SQL exercise:
-1. Install and open Microsoft SQL Server Management Studio.
-2. Connect to your local SQL Server instance.
-3. Open the Day 01 script:
-   days/2026-12-28-day-01-sql-foundations-and-domain-modeling/sql/employee_management_system.sql
-4. Read the section comments and execute the database/table setup and
-   data insertion sections first.
-5. Run the SELECT exercises and inspect the Results pane.
-6. Run UPDATE and DELETE exercises only when ready, because they
-   modify stored data.
-7. Verify changes with appropriate SELECT statements.
-Important: Run the read-only SELECT exercises before the
-UPDATE and DELETE sections if you want to inspect the original
-sample data. Use a practice database and review destructive statements
-before execution.
+```
 
-Documentation and evidence standards
-To keep this repository accurate and useful:
-- Record the actual training date separately from the date a
-  screenshot was captured.
-- Include only work that was studied, attempted, or completed.
-- Keep SQL scripts readable, logically sectioned, and commented where
-  helpful.
-- Explain the purpose of important queries and database objects.
-- Preserve genuine screenshots; do not present illustrative images as
-  execution evidence.
-- Do not claim that a query ran successfully unless its execution was
-  verified.
-- Avoid uploading passwords, access tokens, personal information, or
-  confidential company/training material.
-- Add new work in a dated daily folder rather than mixing unrelated
-  exercises.
-Skills being documented
-This repository will grow as the training progresses. Depending on the
-topics covered, the learning log may include:
-- SQL and relational database fundamentals
-- T-SQL and SQL Server Management Studio
-- Database and table design
-- Data manipulation and querying
-- Joins, subqueries, CTEs, and window functions
-- Data cleaning and transformation
-- ETL and data pipeline concepts
-- Python for data engineering
-- Data warehousing and related tools
-Only topics actually covered or practised will be added to the relevant
-daily log.
-Progress
-- [x] Day 01 --- 28 December 2026: SQL foundations and domain
-  modelling documented
-- [ ] Day 02 --- Add after the day's training work is provided
-- [ ] Day 03 --- Add after the day's training work is provided
-Maintained as a learning portfolio for Hexaware Data Engineering
-training.
+Each training day will have its own folder containing:
+
+- **README.md** – Daily objectives, concepts, practical implementation and explanations.
+- **sql/** – SQL scripts and database exercises.
+- **notes/** – Technical notes and concept explanations.
+- **evidence/** – Screenshots of actual implementations and execution results.
+
+---
+
+## Technologies and Skills
+
+The repository will progressively document practical experience with the following technologies and concepts as they are covered in training.
+
+| Area                   | Technologies / Concepts                         |
+| ---------------------- | ----------------------------------------------- |
+| Database               | Microsoft SQL Server                            |
+| Query Language         | SQL, T-SQL                                      |
+| Programming            | Python                                          |
+| Data Processing        | Pandas, NumPy                                   |
+| Big Data               | Apache Spark, PySpark                           |
+| Data Warehousing       | Dimensional Modeling, Fact and Dimension Tables |
+| Cloud Data Engineering | Azure Databricks, Azure Data Factory            |
+| Data Transformation    | Delta Lake, dbt                                 |
+| Workflow Orchestration | Apache Airflow                                  |
+| DevOps                 | Azure DevOps, CI/CD                             |
+
+---
+
+## Documentation Standards
+
+Every training day will follow a consistent documentation approach:
+
+1. Training objectives and topics.
+2. Detailed explanations of concepts.
+3. Practical assignments and problem statements.
+4. Complete and executable source code.
+5. Step-by-step implementation instructions.
+6. Execution outputs and validation.
+7. Errors encountered and their solutions.
+8. Key learnings and technical observations.
+9. Genuine screenshots and supporting evidence.
+
+All implementations will be documented based on actual training activities and verified results.
+
+---
+
+## Training Progress Tracker
+
+| Day    | Date             | Training Status |
+| ------ | ---------------- | --------------- |
+| Day 01 | 28 December 2026 | Completed       |
+| Day 02 | 29 December 2026 | Upcoming        |
+| Day 03 | 30 December 2026 | Upcoming        |
+| Day 04 | 31 December 2026 | Upcoming        |
+
+*Additional days will be added as the training progresses.*
+
+---
+
+## Objective
+
+To build a comprehensive Data Engineering learning portfolio that demonstrates practical implementation skills, technical understanding, problem-solving ability, and consistent learning throughout the Hexaware training program.
+
+---
+
+\<p align="center">
+&#x20; \<b>HEX AWARE DATA ENGINEERING TRAINING\</b>\<br/>
+&#x20; Learning • Implementing • Documenting • Improving
+\</p>
