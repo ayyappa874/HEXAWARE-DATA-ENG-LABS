@@ -1,1 +1,120 @@
+# Day 01 — SQL Foundations and Domain Modeling
 
+**Training date:** 28 December 2026  
+**Training:** Hexaware Data Engineering  
+**Environment:** Microsoft SQL Server Management Studio (SSMS)  
+**Status:** SQL script prepared and SSMS/table-design screenshots added. The screenshots show successful query execution; full statement-by-statement verification remains reproducible from the included script.
+
+## 1. Learning objectives
+
+- Understand classes, objects, inheritance, and composition as introductory domain-modeling concepts.
+- Identify real-world entities and their attributes before designing database tables.
+- Understand how SQL Server stores structured data in tables.
+- Create a database and table with appropriate data types and constraints.
+- Practise `INSERT`, `SELECT`, `UPDATE`, `DELETE`, and aggregate queries in T-SQL.
+
+## 2. Class notes — object-oriented and domain concepts
+
+### Class and object
+A **class** is a blueprint that defines the attributes and behaviour of a type of object. An **object** is a concrete instance created from a class and holds actual values.
+
+Example discussed in class:
+- `Product` is a class.
+- `prod`, `prod1`, and `prod2` are separate objects created from the `Product` class.
+
+### Inheritance — “is-a” relationship
+Inheritance models a specialised type based on a more general parent type. The class notes used `Employee` as the parent class and `Developer`, `Manager`, `Tester`, and `HR` as specialised employee types.
+
+### Composition / has-a relationship
+Composition models an object that contains or owns other related components. The class notes used a `Car` that has an `Engine`, `Policy`, and `Brake`.
+
+### Domain-driven modeling and entities
+Domain-driven design (DDD) starts by understanding the business domain and its important concepts. The class notes gave examples:
+- **Student** (education domain): ID, FirstName, LastName, Address, PhoneNumber.
+- **Product** (retail domain): BarCode, Price, ManuDate, ExpDate, and other product attributes.
+
+These domain entities and attributes help identify candidate database tables and columns. A class and a database table are related modeling ideas, but they are not identical: a class defines behaviour as well as state, while a relational table stores rows and columns.
+
+## 3. SQL and SQL Server overview
+
+**SQL (Structured Query Language)** is used to define, query, and manipulate data in relational databases. **T-SQL** is Microsoft's SQL Server dialect, supported by SQL Server and commonly executed through SSMS.
+
+Core command groups practised:
+- **DDL:** `CREATE DATABASE`, `CREATE TABLE` — define database structures.
+- **DML:** `INSERT`, `UPDATE`, `DELETE` — change stored data.
+- **DQL:** `SELECT` — retrieve data (often taught as a separate category).
+- **Constraints:** `PRIMARY KEY`, `IDENTITY`, `NOT NULL`, `CHECK`, and `DEFAULT` — protect data quality.
+
+## 4. Practical exercise — Employee Management System
+
+The accompanying SQL script implements the supplied Employee Management System exercise:
+1. Create `EmployeeDB` and `Employees`.
+2. Insert the ten supplied employee records.
+3. Run the 15 SELECT exercises.
+4. Run the seven UPDATE exercises.
+5. Run the four DELETE exercises.
+6. Run the eight additional aggregate/reporting challenges.
+
+**Important execution note:** Run the SELECT and aggregate sections before UPDATE/DELETE if you want to observe the original data. UPDATE and DELETE statements permanently change the database unless wrapped in a transaction and rolled back. The script uses clearly separated sections; read each section before executing it.
+
+
+## 5. SSMS evidence and observed results
+
+The evidence folder contains three screenshots supplied for this SQL exercise:
+
+- `employees-table-structure.webp` — the `Employees` table design view, showing `EmployeeId` as the primary key and the employee attributes.
+- `ssms-query-results-1.webp` and `ssms-query-results-2.webp` — SSMS query editor and result grids. The visible query updates Priya's city to Hyderabad, and the result grids show outputs from multiple executed SELECT statements.
+
+The SSMS desktop clock in the supplied screenshots shows **30 December 2026**. The work is filed under the **28 December 2026 training day** as requested; the screenshot capture date is not represented as the training date.
+
+The screenshots provide evidence of table structure and successful query execution. They do not, by themselves, prove that every statement in the SQL script was executed. The full script is included so the work can be reproduced.
+
+## 6. SSMS execution steps
+
+1. Open SQL Server Management Studio and connect to your SQL Server instance.
+2. Select **New Query**.
+3. Open `sql/employee_management_system.sql` or paste its contents into the query editor.
+4. Execute the database/table creation and INSERT sections first.
+5. Refresh **Object Explorer → Databases** and expand `EmployeeDB → Tables`.
+6. Execute the SELECT and challenge sections and inspect the Results grid.
+7. Execute UPDATE and DELETE sections only when ready; verify each with a SELECT query.
+8. Save the script and capture screenshots showing the query and its results. Add those genuine screenshots to `evidence/`.
+
+## 7. SQL logical query processing order
+
+For a typical SELECT query, the logical processing order is:
+
+1. `FROM` (including JOIN and ON)
+2. `WHERE`
+3. `GROUP BY`
+4. `HAVING`
+5. `SELECT`
+6. `DISTINCT`
+7. `ORDER BY`
+8. `TOP` (conceptually applied with the final ordering in SQL Server)
+
+This is the logical order used to understand query semantics, not a guarantee of the physical execution plan. SQL Server's optimizer may choose a different physical strategy.
+
+## 8. Validation checklist
+
+- [ ] Database `EmployeeDB` exists.
+- [ ] Table `dbo.Employees` has the required columns and constraints.
+- [ ] Ten initial employee rows are inserted.
+- [ ] SELECT exercises return expected records.
+- [ ] Aggregate results are checked.
+- [ ] UPDATE statements are verified.
+- [ ] DELETE statements are verified.
+- [ ] SSMS screenshots are added to `evidence/`.
+- [x] Supplied SSMS table-design screenshot is included.
+- [x] Supplied Jupyter ingestion and profiling screenshots are included.
+- [ ] Python script is rerun locally and fresh output is captured.
+
+## 9. Evidence
+
+The two supplied class-note screenshots, the SSMS Employees table-design screenshot, and the two supplied Jupyter screenshots are included in `evidence/`. The AI-generated side panel visible in the second original screenshot has been excluded. SSMS execution screenshots are pending and should be added after the queries are run.
+
+## 9. Evidence and provenance
+
+All three SSMS screenshots in `evidence/` were supplied by the trainee and retained as original WebP images. They show the Employee table structure and successful query result grids. The screenshot capture date is 30 December 2026; the training-day folder remains dated 28 December 2026.
+
+The unrelated Jupyter/Titanic screenshots have been excluded from this version.
