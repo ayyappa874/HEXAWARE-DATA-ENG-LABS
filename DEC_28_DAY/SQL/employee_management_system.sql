@@ -1,16 +1,6 @@
-/*
-    Hexaware Data Engineering Training
-    Day 01 | 28 December 2026
-    Exercise: Employee Management System
-    Platform: Microsoft SQL Server (T-SQL) / SSMS
 
-    Run the sections in order. Run SELECT and aggregate challenges before
-    UPDATE and DELETE if you want to inspect the original inserted data.
-*/
-
--- =========================================================
 -- 1. CREATE DATABASE
--- =========================================================
+
 IF DB_ID(N'EmployeeDB') IS NULL
     CREATE DATABASE EmployeeDB;
 GO
@@ -18,9 +8,8 @@ GO
 USE EmployeeDB;
 GO
 
--- =========================================================
 -- 2. CREATE TABLE
--- =========================================================
+
 IF OBJECT_ID(N'dbo.Employees', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.Employees
@@ -36,9 +25,8 @@ BEGIN
 END;
 GO
 
--- =========================================================
 -- 3. INSERT TEN EMPLOYEES
--- =========================================================
+
 INSERT INTO dbo.Employees
     (EmployeeName, Department, Salary, City, JoiningDate)
 VALUES
@@ -54,9 +42,7 @@ VALUES
     ('Neha', 'IT', 60000, 'Pune', '2023-07-22');
 GO
 
--- =========================================================
 -- 4. READ / SELECT EXERCISES
--- =========================================================
 
 -- 4.1 Retrieve all employees.
 SELECT * FROM dbo.Employees;
@@ -104,10 +90,8 @@ SELECT * FROM dbo.Employees WHERE Department <> 'Sales';
 -- 4.15 Employees whose names end with a.
 SELECT * FROM dbo.Employees WHERE EmployeeName LIKE '%a';
 
--- =========================================================
 -- 5. ADDITIONAL AGGREGATE / REPORTING CHALLENGES
 -- Run before UPDATE / DELETE to retain the original dataset.
--- =========================================================
 
 -- 5.1 Total number of employees.
 SELECT COUNT(*) AS TotalEmployees FROM dbo.Employees;
@@ -144,9 +128,7 @@ SELECT MAX(Salary) AS SecondHighestSalary
 FROM dbo.Employees
 WHERE Salary < (SELECT MAX(Salary) FROM dbo.Employees);
 
--- =========================================================
 -- 6. UPDATE EXERCISES
--- =========================================================
 
 -- 6.1 Update Rahul's salary to 65000.
 UPDATE dbo.Employees
@@ -186,11 +168,9 @@ WHERE City = 'Bangalore';
 -- Verify updates.
 SELECT * FROM dbo.Employees ORDER BY EmployeeId;
 
--- =========================================================
 -- 7. DELETE EXERCISES
 -- CAUTION: These statements permanently remove rows.
 -- Run one at a time and inspect the affected rows first.
--- =========================================================
 
 -- 7.1 Delete employee named Neha.
 DELETE FROM dbo.Employees
