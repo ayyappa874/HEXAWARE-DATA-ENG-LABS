@@ -1,12 +1,3 @@
-/*
-    HEXAWARE DATA ENGINEERING TRAINING
-    DAY 02 - 29 DECEMBER 2026
-    LIBRARY MANAGEMENT SYSTEM - SQL SERVER PRACTICE
-
-    Source: LibraryDB_SQL_Server_Exercise PDF supplied for Day 02.
-    Run the sections in order in SQL Server Management Studio (SSMS).
-    The INSERT section is intended to run once on empty tables.
-*/
 
 IF DB_ID(N'LibraryDB') IS NULL
     CREATE DATABASE LibraryDB;
